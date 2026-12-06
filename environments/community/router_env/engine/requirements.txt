@@ -256,7 +256,7 @@ protobuf==5.29.4
     #   proto-plus
 psutil==7.0.0
     # via livekit-agents
-pyasn1==0.6.1
+pyasn1==0.6.5
     # via
     #   pyasn1-modules
     #   rsa
