@@ -70,7 +70,7 @@ executing==2.2.0
     # via logfire
 fastapi==0.115.12
     # via engine (pyproject.toml)
-filelock==3.18.0
+filelock==4.3.0
     # via
     #   engine (pyproject.toml)
     #   huggingface-hub
