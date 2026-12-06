@@ -175,7 +175,7 @@ markdown-it-py==3.0.0
     # via rich
 markupsafe==3.0.2
     # via jinja2
-mcp==1.9.0
+mcp==1.30.0
     # via livekit-agents
 mdurl==0.1.2
     # via markdown-it-py
