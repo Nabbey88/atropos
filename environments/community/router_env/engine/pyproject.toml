@@ -18,7 +18,7 @@ dependencies = [
     "typing_extensions>=4.8.0",
     # Add missing dependencies for memory system
     "aiofiles>=0.8.0",
-    "filelock>=3.0.0",
+    "filelock>=4.3.0",
     "apscheduler",
     # Add scheduler for background tasks
     #    "apscheduler>=3.0.0,<4.0.0", # Added APScheduler V3
