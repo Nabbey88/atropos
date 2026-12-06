@@ -234,7 +234,7 @@ packaging==25.0
     #   onnxruntime
     #   opentelemetry-instrumentation
     #   transformers
-pillow==11.2.1
+pillow==13.0.0
     # via livekit-agents
 propcache==0.3.1
     # via
