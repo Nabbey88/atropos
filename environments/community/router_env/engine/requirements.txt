@@ -196,7 +196,7 @@ numpy==2.2.5
     #   livekit-plugins-turn-detector
     #   onnxruntime
     #   transformers
-oauthlib==3.2.2
+oauthlib==4.0.1
     # via requests-oauthlib
 onnxruntime==1.22.0
     # via
