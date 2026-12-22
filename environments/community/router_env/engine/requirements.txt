@@ -279,7 +279,7 @@ pydantic-settings==2.9.1
     # via
     #   engine (pyproject.toml)
     #   mcp
-pygments==2.19.1
+pygments==2.20.0
     # via rich
 pyjwt==2.10.1
     # via
