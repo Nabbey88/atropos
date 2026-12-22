@@ -14,7 +14,7 @@ dependencies = [
     "logfire>=0.19.0",
     "httpx>=0.25.0", # Needed for tests and EmailEngine API communication
     # asyncio is built-in
-    "python-dotenv>=1.0.0",
+    "python-dotenv>=1.2.2",
     "typing_extensions>=4.8.0",
     # Add missing dependencies for memory system
     "aiofiles>=0.8.0",
