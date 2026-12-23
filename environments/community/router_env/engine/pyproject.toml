@@ -24,7 +24,7 @@ dependencies = [
     #    "apscheduler>=3.0.0,<4.0.0", # Added APScheduler V3
     # MCP server dependency - assuming the Python SDK is needed if direct node execution fails
     # 'mcp-sdk @ git+https://github.com/modelcontextprotocol/python-sdk.git', # Uncomment if needed
-    "spotipy>=2.0.0", # Added for Listen Agent Spotify integration
+    "spotipy>=2.25.2", # Added for Listen Agent Spotify integration
     # Add Google API client libraries for Connect Agent direct integration
     "google-api-python-client>=2.0.0",
     "google-auth-oauthlib>=0.7.0",
